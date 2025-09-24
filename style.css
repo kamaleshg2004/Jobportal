@@ -1,0 +1,369 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0077cc;
+}
+
+.logo span {
+  color: #ff6600;
+}
+
+.navlinks {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navlinks a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.navlinks a:hover {
+  color: #0077cc;
+}
+
+.btn {
+  background: #0077cc;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background: #005fa3;
+}
+
+.hero {
+  background: url('./images/hero.jpg') no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5);
+}
+
+.herocontent {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.ctabtn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ff6600;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.ctabtn:hover {
+  background: #e65c00;
+}
+
+.hero1 {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff;
+}
+
+.hero1 h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #0077cc;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background: #f1f1f1;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+.box:hover {
+  background: #e6f2ff;
+}
+
+.box h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #ff6600;
+}
+
+footer {
+  background: #222;
+  color: #ddd;
+  padding: 40px 20px 20px;
+  margin-top: 50px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footerlogo h3 {
+  color: #0077cc;
+  font-size: 24px;
+}
+
+.footerlogo span {
+  color: #ff6600;
+}
+
+.footerlinks ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footerlinks ul li {
+  margin: 8px 0;
+}
+
+.footerlinks ul li a {
+  text-decoration: none;
+  color: #ddd;
+}
+
+.footerlinks ul li a:hover {
+  color: #ff6600;
+}
+
+.footerbottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+}
+
+.loginpage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.loginbox {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  width: 350px;
+  text-align: center;
+}
+
+.loginbox h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.inputbox {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.inputbox label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.inputbox input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.inputbox input:focus {
+  border-color: #0077cc;
+}
+
+.loginbtn {
+  display: inline-block;
+  width: 100%;
+  padding: 12px;
+  background: #0077ff;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.loginbtn:hover {
+  background: #005fcc;
+}
+
+.signuptext {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signuptext a {
+  color: #ff6600;
+  text-decoration: none;
+  font-weight: 500;
+}
+.signuptext a:hover {
+  text-decoration: underline;
+}
+
+.jobspage {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.jobspage h2 {
+  font-size: 32px;
+  color: #0077cc;
+  margin-bottom: 40px;
+}
+
+.jobscontainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.jobcard {
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.jobcard:hover {
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.jobcard h3 {
+  margin-bottom: 10px;
+  color: #ff6600;
+}
+
+.jobcard p {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.applybtn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #0077cc;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.applybtn:hover {
+  background: #005fa3;
+}
+
+.aboutpage {
+  padding: 60px 20px;
+  background: #f9f9f9;
+}
+
+.aboutcontainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.abouttext {
+  flex: 1;
+  min-width: 300px;
+}
+
+.abouttext h2 {
+  font-size: 32px;
+  color: #0077cc;
+  margin-bottom: 20px;
+}
+
+.abouttext p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.aboutimage {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.aboutimage img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}

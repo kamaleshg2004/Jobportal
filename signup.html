@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Portal - Sign Up</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .signupcontainer {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 10px;
+      width: 380px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .signupcontainer h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .signupcontainer label {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .signupcontainer input, 
+    .signupcontainer select {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0 15px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .signupcontainer button {
+      width: 100%;
+      padding: 12px;
+      background: #0077ff;
+      border: none;
+      border-radius: 6px;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .signupcontainer button:hover {
+      background: #005fcc;
+    }
+
+    .signupcontainer p {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .signupcontainer p a {
+      color: #0077ff;
+      text-decoration: none;
+    }
+
+    .signupcontainer p a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="signupcontainer">
+    <h2>Sign Up</h2>
+    <form>
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Create a password" required>
+
+      <label for="role">I am a</label>
+      <select id="role" required>
+        <option value="">Select role</option>
+        <option value="jobseeker">Job Seeker</option>
+        <option value="recruiter">Recruiter</option>
+      </select>
+
+      <button type="submit">Sign Up</button>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </div>
+</body>
+</html>
